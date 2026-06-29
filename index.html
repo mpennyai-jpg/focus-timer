@@ -363,7 +363,7 @@
     timeDisplay.textContent = fmt(remaining);
     document.title = `${fmt(remaining)} — ${mode === 'focus' ? 'Focus' : 'Break'}`;
     const pct = remaining / total;
-    ring.style.strokeDashoffset = CIRCUMFERENCE * pct;
+    ring.style.strokeDashoffset = CIRCUMFERENCE * (1 - pct);
   }
 
   function renderSessions() {
